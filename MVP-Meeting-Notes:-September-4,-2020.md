@@ -1,5 +1,7 @@
 # High level Architecture
 
+![arch](https://github.com/mhlabs/playhem/blob/master/playhem.png)
+
 ## playhem-core
 * Common component for all integrations such as slack, web etc. 
 * Cognito user pool, database, statistics etc.

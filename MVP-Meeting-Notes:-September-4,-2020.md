@@ -1,0 +1,16 @@
+# High level Architecture
+
+## playhem-core
+* Common component for all integrations such as slack, web etc. 
+* Cognito user pool, database, statistics etc.
+
+## playhem-slack
+* Is a frontend-like component.
+* Slack app, slash commands, API GW, Lambda, EventBridge.
+
+## playhem-web
+* Frontend web component
+* Website
+
+## playhem-app
+* Mobile apps

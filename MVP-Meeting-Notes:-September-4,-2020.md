@@ -21,4 +21,5 @@
 * NodeJS
 
 # Roadmap
+* Initial version is to enable playhem-slack and playhem-core. Web & App will be taken up after that.
 * Package the product and make it available via Serverless Application Repository.

@@ -17,5 +17,8 @@
 ## playhem-app
 * Mobile apps
 
+# Tech Specifications
+* NodeJS
+
 # Roadmap
 * Package the product and make it available via Serverless Application Repository.
